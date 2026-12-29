@@ -1,21 +1,40 @@
-# Web developer fullstack TS, passioned by UX design 🎨
+# Hi, I'm Louis 👋
 
-> 🚀 Confirmed Web developer that loves to **design** and **develop** all sort of web projects ! Mainly working on Javascript and Typescript, I like to discover in depth the new features of my favorite framework:  angular. I'm probably **solving problems** on [codewars](https://www.codewars.com/users/louiiuol/completed) or designing various UI on [codepen](https://codepen.io/louiiuol) 💡
+**Senior Full-stack Developer · Angular · TypeScript · Node.js**
 
-## Main Tools 🕹
+I like turning complex business problems into interfaces that feel simple to use. Over the past seven years, I've built web applications from the ground up, with a particular interest in reusable architecture, performance and UI design.
 
-| **Category** | **Technologies** |
-|---------------|------------------|
-| **Languages 🎙️** | <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/-TypeScript-3077C6?style=plastic&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/-CSS-663399?style=plastic&logo=css&logoColor=white" alt="CSS" /> |
-| **Frameworks UI** | <img src="https://img.shields.io/badge/-Angular-DD0031?style=plastic&logo=angular&logoColor=white" alt="Angular" /> <img src="https://img.shields.io/badge/-Tailwind-06B6D4?style=plastic&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> |
-| **Frameworks Server** | <img src="https://img.shields.io/badge/-Nx-143055?style=plastic&logo=nx&logoColor=white" alt="Nx" /> <img src="https://img.shields.io/badge/-Node.js-339933?style=plastic&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/-NestJS-E0234E?style=plastic&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/-RxJS-B7178C?style=plastic&logo=reactivex&logoColor=white" alt="RxJS" /> |
-| **Databases** | <img src="https://img.shields.io/badge/-MySQL-4479A1?style=plastic&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/-Supabase-3FCF8E?style=plastic&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/-Drizzle-C5F74F?style=plastic&logo=drizzle&logoColor=white" alt="Drizzle" /> |
-| **Tools ⚙️** | <img src="https://img.shields.io/badge/-Git-F05032?style=plastic&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/-GitHub-181717?style=plastic&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/-VSCode-0078D4?style=plastic&logo=visual-studio-code&logoColor=white" alt="VSCode" /> <img src="https://img.shields.io/badge/-Postman-FF6C37?style=plastic&logo=postman&logoColor=white" alt="Postman" /> |
-| **DevOps 🚀** | <img src="https://img.shields.io/badge/-Firebase-FFCA28?style=plastic&logo=firebase&logoColor=black" alt="Firebase" /> <img src="https://img.shields.io/badge/-Supabase-3FCF8E?style=plastic&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/-Netlify-00C7B7?style=plastic&logo=netlify&logoColor=white" alt="Netlify" /> <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=plastic&logo=github-actions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/-Sentry-362D59?style=plastic&logo=sentry&logoColor=white" alt="Sentry" /> |
-| **Testing 🧪** | <img src="https://img.shields.io/badge/-Vitest-6E9F18?style=plastic&logo=vitest&logoColor=white" alt="Vitest" /> |
-| **Design 🎨** | <img src="https://img.shields.io/badge/-Figma-F24E1E?style=plastic&logo=figma&logoColor=white" alt="Figma" /> |
+[![Portfolio](https://img.shields.io/badge/Portfolio-C05200?style=flat-square)](https://louiiuol.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-000831?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/louis-godlewski/)
 
+Based in Paris, France. Open to hands-on senior Angular and full-stack TypeScript roles.
 
-***
+## What I've built
 
-<p align='center'>⬇️ Check my projects below ⬇️</p>
+- **5+ Angular applications from scratch**, including products with a public website, a customer dashboard and an admin back office. I use Atomic Design principles and shared components and services to make them easier to evolve.
+- **Pisteur.io at Optee:** built a platform for analysing over one million buildings in four months. Adapted SQL joins to around 50 combinable filters, reducing queries that timed out to roughly two seconds.
+- **Video products at Vidmizer:** designed reusable Angular front-end architecture, worked on REST API contracts and built an embeddable player with Angular Elements and Video.js. As a technical lead, I also mentored developers and reviewed code.
+
+I enjoy working with product and design teams, sharing technical decisions with other engineers and making software that remains maintainable after the first release.
+
+## Selected projects
+
+| Project | What it demonstrates | Links |
+| --- | --- | --- |
+| **La Méthode Claire** | A real educational platform with three user-facing spaces, a lesson library, progress tracking, administration and a NestJS API. Docker, CI/CD and tested backup restoration. | [Live site](https://www.methode-claire.fr/) · [Angular](https://github.com/louiiuol/la-methode-claire/tree/ng-update) · [API](https://github.com/louiiuol/lmc-api/tree/update-project) |
+| **ngx-lib** | A collection of reusable Angular UI components built with the CDK and Tailwind, with component and API documentation. | [Repository](https://github.com/louiiuol/ngx-lib) · [Documentation](https://louiiuol.github.io/ngx-lib/) |
+| **Portfolio** | My own Angular SSR application, with content from Contentful and typed validation. | [Repository](https://github.com/louiiuol/portfolio) · [Live site](https://louiiuol.dev/) |
+| **Nx workspace** · *Work in progress* | A personal monorepo exploring shared UI, domain libraries and developer tooling across future projects. | [Repository](https://github.com/louiiuol/monorepo) |
+
+## My toolbox
+
+![Angular](https://img.shields.io/badge/Angular-000831?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000831?style=flat-square&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-000831?style=flat-square&logo=nestjs&logoColor=white)
+![Nx](https://img.shields.io/badge/Nx-000831?style=flat-square&logo=nx&logoColor=white)
+
+- **Front-end:** Angular, Signals, RxJS, Tailwind CSS, accessible and reusable components
+- **Back-end & data:** Node.js, NestJS, Express, REST, tRPC, PostgreSQL, MySQL
+- **Engineering:** Nx, Docker, GitHub Actions, Vitest, code review and continuous delivery
+- **Product & design:** Figma, functional design, UI/UX collaboration
+
+When I'm not building projects, you'll often find me experimenting with UI ideas on [CodePen](https://codepen.io/louiiuol) or solving problems on [Codewars](https://www.codewars.com/users/louiiuol/completed).
